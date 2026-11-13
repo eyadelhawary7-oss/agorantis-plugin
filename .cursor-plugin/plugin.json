@@ -1,0 +1,6 @@
+{
+  "name": "agorantis",
+  "description": "Product prices and stock at shops, each with the shop's own page and the time it was checked.",
+  "version": "1.0.0",
+  "author": { "name": "Agorantis" }
+}
