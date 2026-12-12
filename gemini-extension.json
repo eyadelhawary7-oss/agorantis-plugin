@@ -1,0 +1,8 @@
+{
+  "name": "agorantis",
+  "version": "0.1.0",
+  "description": "Product prices and stock at stores, each with its proof and check time. Stores are ordered by price and check time only.",
+  "mcpServers": {
+    "agorantis": { "httpUrl": "https://mcp.agorantis.com/mcp" }
+  }
+}
